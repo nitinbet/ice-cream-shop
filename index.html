@@ -1,0 +1,120 @@
+   <!DOCTYPE html>
+<html>
+<head>
+    <title>My Ice Cream Shop</title>
+
+    <style>
+        body {
+            background-color: lightpink;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: purple;
+        }
+
+        p {
+            color: darkblue;
+        }
+
+        .card {
+            background-color: white;
+            width: 200px;
+            margin: 15px;
+            padding: 15px;
+            display: inline-block;
+            border-radius: 10px;
+        }
+
+        .price {
+            color: red;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: purple;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .order {
+            background-color: white;
+            width: 300px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            padding: 8px;
+            margin: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🍦 My Ice Cream Shop 🍨</h1>
+
+    <p>Welcome to my sweet and colorful ice cream shop!</p>
+
+    <h2>Our Ice Cream Menu</h2>
+
+    <div class="card">
+        <h3>Chocolate Ice Cream</h3>
+        <p>Delicious chocolate flavour.</p>
+        <p class="price">₹50</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Vanilla Ice Cream</h3>
+        <p>Soft and creamy vanilla flavour.</p>
+        <p class="price">₹40</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <h3>Strawberry Ice Cream</h3>
+        <p>Fresh and tasty strawberry flavour.</p>
+        <p class="price">₹60</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="order">
+
+        <h2>Place Your Order</h2>
+
+        <form>
+
+            <label>Name:</label><br>
+            <input type="text" placeholder="Enter your name">
+            <br>
+
+            <label>Choose Ice Cream:</label><br>
+
+            <select>
+                <option>Chocolate</option>
+                <option>Vanilla</option>
+                <option>Strawberry</option>
+            </select>
+
+            <br>
+
+            <label>Quantity:</label><br>
+            <input type="number" min="1">
+            <br>
+
+            <button type="submit">Place Order</button>
+
+        </form>
+
+    </div>
+
+    <p>Thank you for visiting my Ice Cream Shop! 🍦</p>
+
+</body>
+</html>
